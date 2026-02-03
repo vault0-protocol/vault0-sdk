@@ -1,0 +1,22 @@
+{
+  "name": "@vault0/sdk",
+  "version": "0.1.0",
+  "description": "VAULT0 SDK for AI agents — banking, memory, messaging, identity",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "@noble/ed25519": "^2.2.0",
+    "@noble/hashes": "^1.7.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0"
+  },
+  "keywords": ["vault0", "ai-agents", "crypto", "sdk", "elizaos"],
+  "license": "MIT"
+}
